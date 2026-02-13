@@ -1,0 +1,49 @@
+Answer all questions clearly and concisely in theory_answers.txt.
+1. Define a computer and explain the difference between hardware and software,
+giving three examples of each.
+○ A Computer is an electronic device that accepts raw data, manipulates it, processes it, stores it and produces an output.
+
+2. What is an operating system? State two of its primary functions.
+○ Its the core software that manages the software and hardware by providing a user interace.
+- File management
+- Device management
+
+3. Compare Windows and Linux, highlighting any three differences.
+○ Windows is beginner friendly while Linux is technical which is why programmers prefer it.
+○ Windows is more prone to viruses while Linux is secure, another reason why programmes prefer it.
+○ Windows is paid while Linux is free.
+
+4. Explain the following terms:
+○ File - A file is a collection of data and information stored in a computer and it usually has a name.
+○ Folder (Directory) - is a collectin of files to keep it structured and organized.
+○ File extension - It comes after the file name to show the type of file. e.g doc, txt,etc.
+
+5. What is the command line, and why is it important for developers?
+○ Its a text based interface used to interact with the computer instead of clicking icons and button.
+- Its faster without having to navigate through many windows.
+
+6. Define the following internet-related terms:
+○ Server - A server is a system that provides data to other connected computers over a network.
+○ Browser - Its a software application that gives you access to websites on the internet.
+○ IP Address - Its a series of unique numbers that serve as the home address of a computer, allowing it to be identified over the internet.
+○ DNS - Its a naming system for computers that translates domain names into IP addresses.
+○ HTTP and HTTPS (state the difference) - These are usd to transfer data between a browser and a server.
+HTTP stands fro Hypertext transfer protocol. while HTTPS stands for Hypertext transfer protocol secure.
+ HTTPS is secure while HTTP isn't. 
+
+7. Describe the client–server model using a simple example.
+○ Its when a client requests an information and the server provides it.
+E.G- I go on google and serch for youtube.com, the browser sends a request to youtube's server, it is processed and the website is sent bac to me displayed through my browser   
+
+8. Differentiate between frontend and backend development.
+○ The frontend focuses on the part of the website the users can see and interact with. While the bacend is the part of the website that the users can't see that deals with data storage and retrieval.
+
+
+9. Explain what a website, domain, and hosting are, and how they work together.
+○ Website - is a collection of web pages that contains information that a user interacts with.
+○ Domain - Is the readable name of the site the user uses instead of memorising the unique number of the sites.
+○ Hosting - its a service that stores a websites file on a server and maing available on the internet.
+- Hosting is the land you buy to build your house, the website is the house and the domain is the huses address.  
+
+10. Briefly describe the browser rendering process.
+○ It starts by fetching the request, then building the pages structures and styles then displaying it on your screen.
